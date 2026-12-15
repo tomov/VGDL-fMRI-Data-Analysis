@@ -1,0 +1,43 @@
+panel	script	casename	kind	notes
+2C	figure2	plot_behavior	plot	Human vs EMPA vs DDQN expected payout
+3B_EMPA	figure3	plot_gp_CV_EMPA	brainmap	GP encoding t-map, EMPA theory (also S3C)
+3B_DDQN	figure3	plot_gp_CV_DDQN	brainmap	GP encoding t-map, DDQN (see PLAN.md risk 5)
+3B_PCA	figure3	plot_gp_CV_PCA	brainmap	GP encoding t-map, PCA
+3B_VAE	figure3	plot_gp_CV_VAE	brainmap	GP encoding t-map, VAE
+3C	figure3	plot_gp_CV_rois_fraction_AAL2_GP_EMPA	plot	fraction of significant voxels per ROI
+4B	figure4	GLM_102	brainmap	theory-update GLM t-map (also S7A)
+4C	figure4	plot_PETH_AAL2_GLM_102_BOLD	plot	BOLD PETHs
+4D	figure4	plot_PETHs_bars_AAL2_GLM_102_BOLD	plot	20-s average BOLD change
+5B	figure4	plot_glm_bic_bms_AAL2_GLM_102_multiplex_with_controls	plot	GLM comparison dBIC; console output = Table 1 PXPs
+6A	figure6	contrast_overlap_GP_EMPA_GLM_102	brainmap	overlap of GP-EMPA and GLM 102 maps
+6B	figure6	plot_PETH_AAL2_GP_EMPA_GLM_102_GP	plot	GP predictivity PETHs
+6C	figure6	plot_PETH_bars_AAL2_GP_EMPA_GLM_102_GP	plot	20-s average dz
+S1A	figure_neuron_R1_behavior	ablations_learning	plot	learning curves + ablations
+S1C	figure_neuron_R1_regressors	example_HRRs	plot	synthetic HRR example (no data)
+S2A	figure_neuron_R1_regressors	theory_HRRs	plot	HRR design matrix, subject 1
+S2B	figure_neuron_R1_regressors	theory_kernel	plot	GP kernel, subject 1
+S2C	figure_neuron_R1_regressors	tsne_per_game	plot	t-SNE of theory embeddings
+S3A	figure3	plot_gp_CV_game	brainmap	game-identity encoding model
+S3B	figure3	plot_gp_CV_EMPA_noproject	brainmap	EMPA, not controlling for game identity
+S4A	figure3	plot_gp_CV_rois_fraction_AAL2_GP_EMPA__outliers	plot	per-ROI fractions with outliers
+S4B	figure3	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__outliers	plot	macro-ROI fractions
+S4C	figure_neuron_R1_regressors	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__components_and_EMPA__outliers	plot	theory components
+S4D	figure_neuron_R2	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__outliers__by_game	plot	within-game model comparison
+S4E	figure_neuron_R2	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__outliers__by_game__more_planning	plot	more-planning games
+S4F	figure_neuron_R2	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__outliers__by_game__less_planning	plot	less-planning games
+S4G	figure_neuron_R2	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__more_verses_less_planning	plot	EMPA more vs less planning
+S4H	figure_neuron_R2	plot_gp_CV_rois_fraction_AAL2_GP_EMPA_grouped__approachavoid	plot	approach/avoid attributes
+S5A	figure_neuron_R1_learning	theory_update_timecourse_3	plot	theory-update histograms by game; prints Mann-Kendall
+S5B	figure_neuron_R1_learning	theory_update_timecourse	plot	theory-update histograms per level
+S6	figure4	plot_confirmatory_betas_for_masks_AAL2_GLM_102	plot	GLM 102 betas in 16 ROIs
+S7B	figure_neuron_R1_learning	GLM_196_first_partition	brainmap	partition 1
+S7C	figure_neuron_R1_learning	GLM_196_second_partition	brainmap	partition 2
+S7D	figure_neuron_R1_learning	GLM_196_third_partition	brainmap	partition 3
+S7E	figure4	plot_PETH_components_AAL2_GLM_102_BOLD	plot	object/relation/goal update PETHs
+S7F	figure4	plot_PETHs_bars_components_AAL2_GLM_102_BOLD	plot	20-s averages
+S8A	figure_neuron_R2	corr_theory_HRR_theory_update__subj_1	plot	subject 1
+S8B	figure_neuron_R2	corr_theory_HRR_theory_update__all_subj	plot	all subjects
+S8C	figure_neuron_R1_rois	plot_PETH_AAL2_GP_EMPA_GLM_102_GP__R1_rois	plot	a-priori ROIs
+S8D	figure_neuron_R1_rois	plot_PETH_bars_AAL2_GP_EMPA_GLM_102_GP__R1_rois	plot	a-priori ROIs, averages
+S8E	figure6	plot_PETH_components_AAL2_GP_EMPA_GLM_102_GP	plot	component-update dz PETHs
+S8F	figure6	plot_PETH_bars_AAL2_GP_EMPA_GLM_102_GP_components	plot	averages

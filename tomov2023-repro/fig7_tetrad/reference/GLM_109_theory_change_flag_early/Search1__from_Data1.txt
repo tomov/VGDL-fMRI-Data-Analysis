@@ -1,0 +1,38 @@
+Graph Nodes:
+IFGtriang;IFGoperc;MFG;SFG;SMA;SOG;IOG;MOG;FFG;LING;CAL;CUN
+
+Graph Edges:
+1. CAL --> CUN
+2. FFG --> CAL
+3. FFG --> CUN
+4. FFG --> LING
+5. IFGoperc --> IOG
+6. IFGoperc --- MFG
+7. IFGoperc --> MOG
+8. IFGoperc --> SMA
+9. IFGtriang --> FFG
+10. IFGtriang --- IFGoperc
+11. IFGtriang --- MFG
+12. IFGtriang --> SMA
+13. IOG --> FFG
+14. IOG --> LING
+15. LING --> CAL
+16. MFG --> FFG
+17. MFG --> SMA
+18. MOG --> CUN
+19. MOG --> IOG
+20. MOG --> LING
+21. MOG --> SOG
+22. SFG --- IFGtriang
+23. SFG --- MFG
+24. SFG --> MOG
+25. SFG --> SMA
+26. SOG --> CAL
+27. SOG --> CUN
+28. SOG --> FFG
+29. SOG --> LING
+30. SOG --> SMA
+
+Graph Attributes:
+BIC: 0.000000
+

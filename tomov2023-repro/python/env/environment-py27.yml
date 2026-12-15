@@ -1,0 +1,13 @@
+# Python 2.7 env: EMPA (py_vgdl), HRR kernels, DDQN (RC_RL), DQN-layer / pixel-PCA / VAE kernel scripts, theory tools.
+# conda-forge only (no Anaconda `defaults` channel). The lab originally used python 2.7.18 from `defaults`;
+# conda-forge's last 2.7 build is 2.7.15 (same ABI, cp27mu).
+#   mamba env create -p $PREFIX -f environment-py27.yml
+#   $PREFIX/bin/python -m pip --version || $PREFIX/bin/python -m ensurepip   # mamba>=2 does not link noarch pip for py2.7
+#   $PREFIX/bin/python -m pip install -U 'pip<21' 'setuptools<45' wheel
+#   $PREFIX/bin/python -m pip install -r requirements-py27.txt -c constraints-py27.txt
+name: tomov2023-py27
+channels:
+  - conda-forge
+dependencies:
+  - python=2.7.15
+  - pip<21

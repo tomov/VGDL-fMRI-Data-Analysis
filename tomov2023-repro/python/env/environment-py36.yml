@@ -1,0 +1,11 @@
+# Python 3.6 env: pixel PCA fit (images_pca.py), VAE training/inference (images_vae.py, images_vae_inference.py).
+# These scripts were run in the lab's `pedro3` env (python 3.6.13).
+#   mamba env create -p $PREFIX -f environment-py36.yml
+#   $PREFIX/bin/pip install -r requirements-py36.txt -c constraints-py36.txt
+name: tomov2023-py36
+channels:
+  - conda-forge
+dependencies:
+  - python=3.6.13
+  - pip<22
+  - wheel

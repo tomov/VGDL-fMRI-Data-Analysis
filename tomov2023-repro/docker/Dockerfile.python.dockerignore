@@ -1,0 +1,6 @@
+# used instead of the repo-root .dockerignore when building docker/Dockerfile.python (BuildKit picks this up automatically;
+# podman/buildah: --ignorefile docker/Dockerfile.python.dockerignore)
+*
+!python/
+python/**/__pycache__
+python/**/*.pyc

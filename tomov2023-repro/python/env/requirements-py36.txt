@@ -1,0 +1,17 @@
+# Top-level packages for the Python 3.6 scripts (images_pca.py, images_vae.py, images_vae_inference.py).
+# Versions = lab `pedro3` env. Deviation: CPU torch builds (pedro3: 1.10.1+cu102).
+--find-links https://download.pytorch.org/whl/torch_stable.html
+numpy==1.19.5
+scipy==1.5.4
+torch==1.10.1+cpu
+torchvision==0.11.2+cpu
+pandas==1.1.5
+matplotlib==3.3.4
+scikit-learn==0.24.2
+scikit-image==0.17.2
+opencv-python==4.5.3.56
+Pillow==8.3.1
+cloudpickle==1.6.0
+ipython==7.16.1
+imageio==2.9.0
+pymongo==3.12.0

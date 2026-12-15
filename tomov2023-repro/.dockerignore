@@ -1,0 +1,5 @@
+*
+!docker/app/tomov2023
+!docker/entrypoint.sh
+!fig7_tetrad/
+fig7_tetrad/out/

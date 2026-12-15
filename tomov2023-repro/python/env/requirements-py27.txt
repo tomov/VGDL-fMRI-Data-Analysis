@@ -1,0 +1,24 @@
+# Top-level packages imported by the Python 2.7 code. Versions = lab `pedro` env (2021-2022) used for the paper.
+# constraints-py27.txt (full `pip freeze` of that env) pins every transitive dependency.
+# Deviation from `pedro`: CPU builds of torch/torchvision (pedro: same versions, CUDA);
+# faulthandler==3.2 dropped (removed from PyPI; fmri_agentPlay.py now imports it optionally).
+--find-links https://download.pytorch.org/whl/torch_stable.html
+numpy==1.16.6
+scipy==1.2.2
+scikit-learn==0.20.4
+scikit-image==0.14.3
+pandas==0.24.2
+matplotlib==2.2.4
+h5py==2.10.0
+pymongo==3.9.0
+cloudpickle==1.2.1
+pygame==1.9.6
+PyBrain==0.3
+termcolor==1.1.0
+ipython==5.8.0
+imageio==2.5.0
+Pillow==6.2.1
+opencv-python==4.2.0.32
+gym==0.16.0
+torch==1.4.0+cpu
+torchvision==0.5.0+cpu

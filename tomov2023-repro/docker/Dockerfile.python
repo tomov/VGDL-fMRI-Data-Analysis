@@ -1,0 +1,50 @@
+# tomov2023-repro-python: Python side of the Tomov et al. 2023 (Neuron) reproducibility package.
+# Two interpreters, as in the original lab setup:
+#   /opt/conda/envs/py27  (python 2.7)  EMPA (py_vgdl), HRR kernels, DDQN (RC_RL), DQN-layer/pixel-PCA/VAE kernels, theory tools
+#   /opt/conda/envs/py36  (python 3.6)  pixel-PCA fit, VAE training/inference
+# CPU-only torch. See python/README.md.
+#
+# Build (from the repo root):
+#   docker build -f docker/Dockerfile.python -t tomov2023-repro-python .        (BuildKit uses docker/Dockerfile.python.dockerignore)
+#   podman build -f docker/Dockerfile.python --ignorefile docker/Dockerfile.python.dockerignore -t tomov2023-repro-python .
+# Smoke test (no MongoDB needed; theory strings from derivatives/tomov2023repro):
+#   docker run --rm -v /path/to/theory_strings:/ts:ro \
+#     -e THEORY_STRINGS=/ts/theory_strings_cannon_repro_regressors_subj-01.jsonl.gz \
+#     tomov2023-repro-python bash /opt/tomov2023/python/smoke/run_smoke.sh
+# Run a script (MongoDB reachable at host:port):
+#   docker run --rm -v $PWD/work:/work -e TOMOV2023_MONGO_HOST=host tomov2023-repro-python \
+#     python2 /opt/tomov2023/python/hrr/HRR.py --subj-id=1 --approach-avoid=0 ...
+FROM mambaorg/micromamba:1.5.10-bookworm-slim
+
+USER root
+# gcc: py2.7 sdists (PyBrain, gym); libgl1, libglib2.0-0, libsm6, libxext6, libxrender1: opencv-python
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev ca-certificates libgl1 libglib2.0-0 libsm6 libxext6 libxrender1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY python/env /opt/tomov2023/python/env
+RUN micromamba create -y -p /opt/conda/envs/py27 -f /opt/tomov2023/python/env/environment-py27.yml \
+ && micromamba create -y -p /opt/conda/envs/py36 -f /opt/tomov2023/python/env/environment-py36.yml \
+ && micromamba clean -a -y
+RUN (/opt/conda/envs/py27/bin/python -m pip --version || /opt/conda/envs/py27/bin/python -m ensurepip) \
+ && /opt/conda/envs/py27/bin/python -m pip install --no-cache-dir -U 'pip<21' 'setuptools<45' wheel \
+ && /opt/conda/envs/py27/bin/python -m pip install --no-cache-dir \
+        -r /opt/tomov2023/python/env/requirements-py27.txt -c /opt/tomov2023/python/env/constraints-py27.txt \
+ && /opt/conda/envs/py36/bin/pip install --no-cache-dir \
+        -r /opt/tomov2023/python/env/requirements-py36.txt -c /opt/tomov2023/python/env/constraints-py36.txt \
+ && ln -s /opt/conda/envs/py27/bin/python /usr/local/bin/python2 \
+ && ln -s /opt/conda/envs/py36/bin/python /usr/local/bin/python3.6
+
+COPY python /opt/tomov2023/python
+RUN chmod -R a+rX /opt/tomov2023/python
+
+# Same settings as python/repro_env.sh (outputs under /work; mount it).
+ENV TOMOV2023_PY=/opt/tomov2023/python \
+    TOMOV2023_WORK_DIR=/work \
+    MY_LAB=/work MY_SCRATCH=/work MY_CANNON_SCRATCH=/work MY_HOME=/work \
+    TOMOV2023_MONGO_HOST=localhost TOMOV2023_MONGO_PORT=27017 TOMOV2023_MONGO_DB=heroku_7lzprs54 \
+    PYTHONPATH=/opt/tomov2023/python/empa:/opt/tomov2023/python/hrr:/opt/tomov2023/python/ddqn:/opt/tomov2023/python/features:/opt/tomov2023/python/theories \
+    PYTHONNOUSERSITE=1 SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy MPLBACKEND=Agg \
+    PY27=/opt/conda/envs/py27/bin/python PY36=/opt/conda/envs/py36/bin/python
+RUN mkdir -p /work/theory_files && chmod -R 777 /work
+WORKDIR /work
+CMD ["bash"]

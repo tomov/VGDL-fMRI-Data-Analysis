@@ -1,0 +1,76 @@
+function EXPT = vgdl_expt()
+
+    % creates EXPT structure for CCNL fMRI processing pipeline
+    % copied from exploration_expt.m from https://github.com/tomov/Exploration-Data-Analysis
+    %
+    % USAGE: EXPT = vgdl_expt()
+    %
+    %
+    % OUTPUTS:
+    %   EXPT - experiment structure with fields
+    %          .TR - repetition time
+    %          .create_multi - function handle for creating multi structure
+    %          .modeldir - where to put model results
+    %          .subject(i).datadir - directory for subject data
+    %          .subject(i).functional - .nii files for runs
+    %          .subject(i).structural - .nii for structural scan
+    %
+    % Momchil Tomov, Mar 2020
+    
+    % set main directory
+    %
+    % Release version: experiment root comes from repro_config (TOMOV2023_EXPT_DIR).
+    exptdir = repro_config('expt_dir');
+    
+    
+   % % Load data from file with all subjects
+   % %
+   % [data, metadata] = load_data(fullfile('data', 'fmri.csv'), true, getGoodSubjects());
+   % 
+    [allSubjects, subjdirs, goodRuns] = vgdl_getSubjectsDirsAndRuns();
+   % allSubjects
+   % metadata.allSubjects
+   % assert(isequal(allSubjects, metadata.allSubjects));
+    
+    for subj = 1:length(allSubjects)
+        subjdir = [exptdir, 'subjects/', subjdirs{subj}, '/'];
+        EXPT.subject(subj).datadir = [subjdir, 'preproc'];
+        
+        EXPT.subject(subj).structural = 'struct.nii';
+        
+        
+        %assert(nRuns{subj} == length(unique(data.runId(strcmp(data.participant, allSubjects{subj})))));
+        
+       
+        i = 1;
+        for run = 1:length(goodRuns{subj})
+            if(goodRuns{subj}(run))
+                EXPT.subject(subj).functional{i} = ['run',sprintf('%03d',run),'.nii'];
+                i = i + 1;
+            end 
+        end
+        %disp(EXPT.subject(subj));
+    end
+    
+    % TR repetition time
+    EXPT.TR = 2; %seconds
+    EXPT.nTRs = 283;
+    EXPT.run_duration = EXPT.TR * EXPT.nTRs;
+
+    % Function handle to create subject multi structure
+    EXPT.create_multi = @vgdl_create_multi;
+    % Function handle to create subject RSA structure
+    EXPT.create_rsa = @vgdl_create_rsa;
+
+    % Where you want model output da:ta to live
+    EXPT.modeldir = [exptdir, 'glmOutput'];
+    % Where the RSA output lives
+    EXPT.rsadir = [exptdir, 'rsaOutput'];
+    
+    % Where the data live, but not sure which data
+    EXPT.datadir = [exptdir, 'testOutput'];
+
+    EXPT.exptdir = exptdir;
+
+
+end

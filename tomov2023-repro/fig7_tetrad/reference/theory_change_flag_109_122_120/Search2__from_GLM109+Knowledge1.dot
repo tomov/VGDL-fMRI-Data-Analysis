@@ -1,0 +1,45 @@
+digraph G {
+  graph [rankdir=TB];
+  node [shape=ellipse, fontname=Helvetica];
+  "IFGtriang";
+  "IFGoperc";
+  "MFG";
+  "SFG";
+  "SMA";
+  "SOG";
+  "IOG";
+  "MOG";
+  "FFG";
+  "LING";
+  "CAL";
+  "CUN";
+  { rank=same; "IFGtriang"; "IFGoperc"; "MFG"; "SFG"; "SMA"; }
+  { rank=same; "SOG"; "MOG"; "IOG"; "FFG"; "LING"; }
+  { rank=same; "CAL"; "CUN"; }
+  "CAL" -> "IOG";
+  "CAL" -> "LING";
+  "CAL" -> "MOG";
+  "CUN" -> "CAL" [dir=none];
+  "CUN" -> "FFG";
+  "CUN" -> "IFGoperc";
+  "CUN" -> "SOG";
+  "FFG" -> "IFGtriang";
+  "FFG" -> "IOG";
+  "FFG" -> "LING";
+  "IFGtriang" -> "IFGoperc";
+  "IOG" -> "SMA";
+  "LING" -> "IOG";
+  "LING" -> "SFG";
+  "MFG" -> "IFGtriang";
+  "MFG" -> "SFG";
+  "MOG" -> "FFG";
+  "MOG" -> "IFGoperc";
+  "MOG" -> "IOG";
+  "MOG" -> "MFG";
+  "MOG" -> "SOG";
+  "SFG" -> "IFGtriang";
+  "SFG" -> "SMA";
+  "SMA" -> "IFGoperc";
+  "SOG" -> "IFGtriang";
+  "SOG" -> "IOG";
+}

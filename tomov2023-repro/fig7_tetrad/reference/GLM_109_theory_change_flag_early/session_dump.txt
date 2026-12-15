@@ -1,0 +1,173 @@
+TetradMetadata version=6.9.0-0 date=Sun Nov 28 17:33:55 EST 2021
+Session: theory_change_flag.tet
+
+=== BOX 'Data1' (name=null, type=Data, xy=315,270)
+parents: []
+model: edu.cmu.tetradapp.model.DataWrapper
+n datasets: 32
+  ds 1 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=1.txt rows=67 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=571.7226468 sumsq=8118.733252 first=6.73768000355227
+  ds 2 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=10.txt rows=65 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=1473.562474 sumsq=17492.75637 first=-1.39980505636301
+  ds 3 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=11.txt rows=54 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=495.6344844 sumsq=6379.916135 first=0.204896275335499
+  ds 4 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=12.txt rows=51 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=404.4117001 sumsq=8060.541867 first=2.07958263924091
+  ds 5 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=13.txt rows=59 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=156.5938349 sumsq=4592.909778 first=1.06070811905733
+  ds 6 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=14.txt rows=57 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=958.1151160 sumsq=9840.006590 first=-1.64009764669105
+  ds 7 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=15.txt rows=36 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=215.9762570 sumsq=6442.022066 first=-0.695278444562157
+  ds 8 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=16.txt rows=56 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=453.5860476 sumsq=8958.953577 first=-3.65744856355147
+  ds 9 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=17.txt rows=50 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=446.3018667 sumsq=4274.931010 first=1.76995218032248
+  ds 10 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=18.txt rows=54 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=305.8765139 sumsq=2555.974150 first=-0.862706282908847
+  ds 11 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=19.txt rows=41 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=788.3422451 sumsq=6746.575885 first=-0.886378803075640
+  ds 12 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=2.txt rows=60 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=-17.24732980 sumsq=9105.493276 first=-4.52563567576738
+  ds 13 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=20.txt rows=50 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=480.8245450 sumsq=3516.598195 first=-0.816482035712227
+  ds 14 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=21.txt rows=53 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=238.7550161 sumsq=4149.577840 first=0.0385458825112326
+  ds 15 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=22.txt rows=54 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=869.7908329 sumsq=14459.91606 first=-1.62026877518991
+  ds 16 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=23.txt rows=39 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=975.8257221 sumsq=9511.013748 first=4.23850180279534
+  ds 17 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=24.txt rows=57 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=-26.49420090 sumsq=4024.082536 first=4.36964877164869
+  ds 18 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=25.txt rows=52 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=515.5939889 sumsq=4455.936257 first=4.97815987520642
+  ds 19 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=26.txt rows=60 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=-381.9944715 sumsq=11947.31533 first=0.286426849995344
+  ds 20 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=27.txt rows=53 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=1037.255452 sumsq=5835.501524 first=4.06667753029458
+  ds 21 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=28.txt rows=53 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=582.2329442 sumsq=4201.967425 first=2.12425725034937
+  ds 22 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=29.txt rows=61 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=396.1317938 sumsq=3397.455400 first=1.50834838594727
+  ds 23 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=3.txt rows=65 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=318.1983412 sumsq=8001.085198 first=-1.18204404398523
+  ds 24 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=30.txt rows=56 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=118.8308731 sumsq=10486.36072 first=2.74148494195601
+  ds 25 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=31.txt rows=55 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=-70.85399786 sumsq=5143.235900 first=-0.597286996158254
+  ds 26 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=32.txt rows=50 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=291.8619555 sumsq=2293.572744 first=1.75385349875941
+  ds 27 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=4.txt rows=65 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=-570.1974285 sumsq=12458.81252 first=-2.82878208210038
+  ds 28 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=5.txt rows=58 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=463.6080016 sumsq=16212.32261 first=0.589099933987000
+  ds 29 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=6.txt rows=66 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=266.6225445 sumsq=10970.92728 first=-1.11751339764894
+  ds 30 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=7.txt rows=60 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=644.1681534 sumsq=9919.137279 first=6.15898973623626
+  ds 31 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=8.txt rows=61 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=30.18945200 sumsq=4213.775260 first=2.82015595834886
+  ds 32 name=get_betas_for_tetrad_theory_change_flag_SPMsubj=9.txt rows=52 cols=12 vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN] sum=482.8003871 sumsq=6305.977797 first=1.84627838984614
+
+=== BOX 'Knowledge1' (name=null, type=Knowledge, xy=435,360)
+parents: [Data1]
+model: edu.cmu.tetradapp.model.KnowledgeBoxModel
+knowledge:
+/knowledge
+addtemporal
+
+1  CAL CUN
+2  FFG IOG LING MOG SOG
+3  IFGoperc IFGtriang MFG SFG SMA
+4 
+5 
+
+forbiddirect
+
+requiredirect
+
+=== BOX 'Search2' (name=null, type=Search, xy=345,480)
+parents: [Data1, Knowledge1]
+model: edu.cmu.tetradapp.model.GeneralAlgorithmRunner
+algorithm: edu.cmu.tetrad.algcomparison.algorithm.multi.ImagesSemBic | IMaGES for continuous variables (using the SEM BIC score)
+algorithm name: null
+parameters(all stored): {addOriginalDataset=true, faithfulnessAssumed=true, maxDegree=100, meekVerbose=false, numRuns=1, numberResampling=0, parallelism=1, penaltyDiscount=1.0, percentResampleSize=90, randomSelectionSize=32, resamplingEnsemble=0, resamplingWithReplacement=true, semBicRule=1, semBicStructurePrior=0.0, symmetricFirstStep=false, varNames=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN], verbose=true}
+parameters(algorithm): {faithfulnessAssumed=true, maxDegree=100, meekVerbose=false, parallelism=1, penaltyDiscount=1.0, randomSelectionSize=32, semBicRule=1, semBicStructurePrior=0.0, symmetricFirstStep=false, verbose=true}
+knowledge: /knowledge
+addtemporal
+
+1  CAL CUN
+2  FFG IOG LING MOG SOG
+3  IFGoperc IFGtriang MFG SFG SMA
+4 
+5 
+
+forbiddirect
+
+requiredirect
+userAlgoSelections: {score=null, linear=false, ind_test=null, algo_type=all, gaussian=false, algo=IMaGES Continuous, knowledge=false}
+runner data: n=32 first=get_betas_for_tetrad_theory_change_flag_SPMsubj=1.txt vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN]
+n result graphs: 1
+graph 0:
+Graph Nodes:
+IFGtriang;IFGoperc;MFG;SFG;SMA;SOG;IOG;MOG;FFG;LING;CAL;CUN
+
+Graph Edges:
+1. CAL --> IOG
+2. CAL --> LING
+3. CAL --> MOG
+4. CUN --- CAL
+5. CUN --> FFG
+6. CUN --> IFGoperc
+7. CUN --> SOG
+8. FFG --> IFGtriang
+9. FFG --> IOG
+10. FFG --> LING
+11. IFGtriang --> IFGoperc
+12. IOG --> SMA
+13. LING --> IOG
+14. LING --> SFG
+15. MFG --> IFGtriang
+16. MFG --> SFG
+17. MOG --> FFG
+18. MOG --> IFGoperc
+19. MOG --> IOG
+20. MOG --> MFG
+21. MOG --> SOG
+22. SFG --> IFGtriang
+23. SFG --> SMA
+24. SMA --> IFGoperc
+25. SOG --> IFGtriang
+26. SOG --> IOG
+
+Graph Attributes:
+BIC: 0.000000
+
+
+
+=== BOX 'Search1' (name=null, type=Search, xy=420,210)
+parents: [Data1]
+model: edu.cmu.tetradapp.model.GeneralAlgorithmRunner
+algorithm: edu.cmu.tetrad.algcomparison.algorithm.multi.ImagesSemBic | IMaGES for continuous variables (using the SEM BIC score)
+algorithm name: null
+parameters(all stored): {addOriginalDataset=true, faithfulnessAssumed=true, maxDegree=100, meekVerbose=false, numRuns=1, numberResampling=0, parallelism=1, penaltyDiscount=1.0, percentResampleSize=90, randomSelectionSize=32, resamplingEnsemble=0, resamplingWithReplacement=true, semBicRule=1, semBicStructurePrior=0.0, symmetricFirstStep=false, varNames=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN], verbose=true}
+parameters(algorithm): {faithfulnessAssumed=true, maxDegree=100, meekVerbose=false, parallelism=1, penaltyDiscount=1.0, randomSelectionSize=32, semBicRule=1, semBicStructurePrior=0.0, symmetricFirstStep=false, verbose=true}
+knowledge: /knowledge
+addtemporal
+
+
+forbiddirect
+
+requiredirect
+userAlgoSelections: {score=null, linear=false, ind_test=null, algo_type=all, gaussian=false, algo=IMaGES Continuous, knowledge=false}
+runner data: n=32 first=get_betas_for_tetrad_theory_change_flag_SPMsubj=1.txt vars=[IFGtriang, IFGoperc, MFG, SFG, SMA, SOG, IOG, MOG, FFG, LING, CAL, CUN]
+n result graphs: 1
+graph 0:
+Graph Nodes:
+IFGtriang;IFGoperc;MFG;SFG;SMA;SOG;IOG;MOG;FFG;LING;CAL;CUN
+
+Graph Edges:
+1. CAL --> CUN
+2. FFG --> CAL
+3. FFG --> CUN
+4. FFG --> LING
+5. IFGoperc --> IOG
+6. IFGoperc --- MFG
+7. IFGoperc --> MOG
+8. IFGoperc --> SMA
+9. IFGtriang --> FFG
+10. IFGtriang --- IFGoperc
+11. IFGtriang --- MFG
+12. IFGtriang --> SMA
+13. IOG --> FFG
+14. IOG --> LING
+15. LING --> CAL
+16. MFG --> FFG
+17. MFG --> SMA
+18. MOG --> CUN
+19. MOG --> IOG
+20. MOG --> LING
+21. MOG --> SOG
+22. SFG --- IFGtriang
+23. SFG --- MFG
+24. SFG --> MOG
+25. SFG --> SMA
+26. SOG --> CAL
+27. SOG --> CUN
+28. SOG --> FFG
+29. SOG --> LING
+30. SOG --> SMA
+
+Graph Attributes:
+BIC: 0.000000
+
+
