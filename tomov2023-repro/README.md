@@ -16,7 +16,10 @@ Two ways to run the same MATLAB code:
 
 **A. Container (no MATLAB license needed; uses the free MATLAB Runtime R2021a).**
 ```bash
-docker build -f docker/Dockerfile -t tomov2023-repro .     # or pull a prebuilt image, see docker/README.md
+# load the image shipped with the dataset (9.4 GB; Apptainer/Singularity: see docker/README.md)
+docker load -i /path/to/ds004323/derivatives/tomov2023repro/containers/tomov2023-repro_0.5.docker.tar
+docker tag localhost/tomov2023-repro:0.5 tomov2023-repro
+# alternative: docker pull tomovm/tomov2023-repro:0.5 && docker tag tomovm/tomov2023-repro:0.5 tomov2023-repro
 docker run --rm -v /path/to/ds004323:/data:ro -v $PWD/out:/out tomov2023-repro "make_figures()"
 docker run --rm -v /path/to/ds004323:/data:ro -v $PWD/out:/out tomov2023-repro fig7 /data/derivatives/tomov2023repro/tier1_figure_source/tetrad /out/fig7
 ```
@@ -33,6 +36,14 @@ Required MATLAB toolboxes: Statistics and Machine Learning. All other dependenci
 
 Outputs go to `$TOMOV2023_OUT_DIR/<panel>/` (PNG + SVG for each figure, console log,
 and for brain maps the thresholded NIfTI + cluster table), plus a `make_figures_summary.csv`.
+
+## Where things are
+
+| what | canonical copy | also at |
+|---|---|---|
+| code (this folder) | OpenNeuro ds004323 `code/repro/` | GitHub, branch `tomov2023-repro` of [tomov/VGDL-fMRI-Data-Analysis](https://github.com/tomov/VGDL-fMRI-Data-Analysis/tree/tomov2023-repro) (folder `tomov2023-repro/`; without the compiled binary). The edits to the model code are also on branch `tomov2023-repro` of [tomov/RC_RL](https://github.com/tomov/RC_RL/tree/tomov2023-repro) (DDQN) and [tsividis/vgdl](https://github.com/tsividis/vgdl/tree/tomov2023-repro) (EMPA/HRR) |
+| data | OpenNeuro ds004323 `derivatives/tomov2023repro/` (checksums in `SHA256SUMS`) | — |
+| container images | OpenNeuro ds004323 `derivatives/tomov2023repro/containers/` | Docker Hub `tomovm/tomov2023-repro:0.5`, `tomovm/tomov2023-repro-python:0.5` (same images; digests in `docker/README.md`) |
 
 ## Layout
 

@@ -29,6 +29,8 @@ group maps) and `tetrad/` (Fig. 7 inputs). The repository layout is described in
 ```bash
 docker load -i $DS/derivatives/tomov2023repro/containers/tomov2023-repro_0.5.docker.tar   # shipped with ds004323
 docker tag localhost/tomov2023-repro:0.5 tomov2023-repro                                   # podman-saved name
+# alternative (same image, from Docker Hub):
+#   docker pull tomovm/tomov2023-repro@sha256:6a886048226d117702bdfa95d1d98cf7ee974647018905c0671f574bab2fe948 && docker tag tomovm/tomov2023-repro@sha256:6a886048226d117702bdfa95d1d98cf7ee974647018905c0671f574bab2fe948 tomov2023-repro
 # or build it:
 docker build -f docker/Dockerfile -t tomov2023-repro .   # needs docker/app/tomov2023 (compiled; see docker/README.md)
 ```

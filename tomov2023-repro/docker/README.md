@@ -10,6 +10,9 @@ Tetrad 6.9.0 (Fig. 7), and Graphviz. Size: ~9.4 GB (the Runtime itself is ~8 GB)
 - Load the saved image shipped with the dataset:
   `docker load -i <ds004323>/derivatives/tomov2023repro/containers/tomov2023-repro_0.5.docker.tar`
   (it loads as `localhost/tomov2023-repro:0.5`; `docker tag localhost/tomov2023-repro:0.5 tomov2023-repro` to use the commands below as written)
+- Alternative: pull the same image from Docker Hub (pin the digest for exact reproducibility):
+  `docker pull tomovm/tomov2023-repro@sha256:6a886048226d117702bdfa95d1d98cf7ee974647018905c0671f574bab2fe948` (tag `tomovm/tomov2023-repro:0.5`);
+  Apptainer: `apptainer pull tomov2023.sif docker://tomovm/tomov2023-repro@sha256:6a886048226d117702bdfa95d1d98cf7ee974647018905c0671f574bab2fe948`
 - Or build it (needs the compiled app in `docker/app/tomov2023`, which requires MATLAB + MATLAB Compiler R2021a):
   ```bash
   matlab -batch "addpath('docker'); build_compiled(pwd, '/path/to/private/spm12_copy', 'docker/app')"
@@ -39,6 +42,7 @@ original Tetrad session. Apptainer (`.sif` built from the saved tar, run as an o
 ## `tomov2023-repro-python` (`Dockerfile.python`) — EMPA, HRR, DDQN, PCA/VAE (tiers 2–3)
 
 See `../python/README.md`. Saved image: `derivatives/tomov2023repro/containers/tomov2023-repro-python_0.5.docker.tar`
-(`docker load -i ...`, loads as `localhost/tomov2023-repro-python:0.5`). Or build with
+(`docker load -i ...`, loads as `localhost/tomov2023-repro-python:0.5`), or
+`docker pull tomovm/tomov2023-repro-python@sha256:ab1d3bc7a43c4a3155111e411915055bccaf9a36fa8b73b1f6e87d58b1bcfcb4` (tag `:0.5`). Or build with
 `docker build -f docker/Dockerfile.python --ignorefile docker/Dockerfile.python.dockerignore -t tomov2023-repro-python .`
 (Podman; with Docker BuildKit, the file `docker/Dockerfile.python.dockerignore` is picked up automatically).
